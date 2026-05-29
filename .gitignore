@@ -1,0 +1,6 @@
+config.json
+*.sqlite3
+*.sqlite3-*
+*.db
+__pycache__/
+*.pyc

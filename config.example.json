@@ -1,0 +1,7 @@
+{
+  "bot_token": "",
+  "database_path": "rentbot.sqlite3",
+  "poll_timeout_seconds": 25,
+  "request_timeout_seconds": 65,
+  "publication_chat_id": -1001234567890
+}
